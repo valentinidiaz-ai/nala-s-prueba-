@@ -1,0 +1,791 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nala’s | La solución que necesitas, de forma simple y personalizada</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="En Nala’s te ayudamos a encontrar soluciones y servicios digitales adaptados a tus necesidades y objetivos, para que puedas ahorrar tiempo y avanzar con mayor claridad.">
+    <meta name="keywords" content="Nala's, soluciones digitales, orientación personalizada, asesoría digital, optimización, servicios digitales">
+    <meta property="og:title" content="Nala’s | Soluciones Digitales Simples y Personalizadas">
+    <meta property="og:description" content="Encuentra la solución digital adecuada para ti. Orientación personalizada sin complicaciones.">
+    <meta property="og:type" content="website">
+
+    <!-- Fonts: Cormorant Garamond (Elegant Serif) & Plus Jakarta Sans (Clean Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                        heading: ['Cormorant Garamond', 'serif'],
+                    },
+                    colors: {
+                        gold: {
+                            50: '#fbf9f1',
+                            100: '#f6eed3',
+                            200: '#ebdca8',
+                            300: '#dfc373',
+                            400: '#d5a844',
+                            500: '#c58f28', /* Classic Rich Gold */
+                            600: '#a7701e',
+                            700: '#85511b',
+                            800: '#6f411e',
+                            900: '#5c351d',
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        h1, h2, h3, h4 {
+            font-family: 'Cormorant Garamond', serif;
+        }
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+        }
+        .pulse-subtle {
+            animation: pulse-border 2.5s infinite;
+        }
+        @keyframes pulse-border {
+            0% { box-shadow: 0 0 0 0 rgba(197, 143, 40, 0.35); }
+            70% { box-shadow: 0 0 0 14px rgba(197, 143, 40, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(197, 143, 40, 0); }
+        }
+        .gold-gradient-text {
+            background: linear-gradient(135deg, #111111 20%, #a7701e 65%, #d5a844 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="bg-white text-stone-900 font-sans antialiased selection:bg-gold-100 selection:text-stone-900 flex flex-col min-h-screen">
+
+    <!-- HEADER & NAVIGATION -->
+    <header class="sticky top-0 z-40 w-full border-b border-stone-200/80 glass-panel transition-all duration-200">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            
+            <!-- Logo -->
+            <a href="#inicio" class="flex items-center gap-3 group focus:outline-none focus:ring-2 focus:ring-gold-500 rounded-lg p-1">
+                <div class="w-10 h-10 rounded-xl bg-stone-950 border border-gold-500/40 flex items-center justify-center text-gold-400 font-heading font-bold text-2xl shadow-md group-hover:border-gold-400 transition-all">
+                    N
+                </div>
+                <div class="flex flex-col">
+                    <span class="text-2xl font-bold font-heading tracking-wider text-stone-950 group-hover:text-gold-600 transition-colors uppercase">Nala’s</span>
+                    <span class="text-[9px] font-semibold tracking-widest text-gold-600 uppercase -mt-1">Soluciones Digitales</span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden md:flex items-center gap-8 text-sm font-medium text-stone-700" aria-label="Navegación principal">
+                <a href="#inicio" class="hover:text-gold-600 transition-colors py-1">Inicio</a>
+                <a href="#como-ayudamos" class="hover:text-gold-600 transition-colors py-1">¿Cómo ayudamos?</a>
+                <a href="#beneficios" class="hover:text-gold-600 transition-colors py-1">Beneficios</a>
+                <a href="#como-funciona" class="hover:text-gold-600 transition-colors py-1">Cómo funciona</a>
+                <a href="#contacto" class="hover:text-gold-600 transition-colors py-1">Contacto</a>
+            </nav>
+
+            <!-- Desktop Header CTA -->
+            <div class="hidden md:flex items-center">
+                <a href="https://wa.me/56966874884?text=Hola,%20vengo%20desde%20la%20página%20web%20de%20Nala’s%20y%20me%20gustaría%20recibir%20información%20y%20orientación%20sobre%20las%20soluciones%20que%20ofrecen." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="inline-flex items-center justify-center gap-2 bg-stone-950 hover:bg-stone-800 text-gold-300 border border-gold-500/50 px-5 py-2.5 rounded-full text-sm font-semibold shadow-sm hover:shadow-md transition-all transform hover:-translate-y-0.5 active:translate-y-0">
+                    <i data-lucide="message-circle" class="w-4 h-4 text-gold-400"></i>
+                    <span>WhatsApp</span>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="mobile-menu-btn" 
+                    type="button" 
+                    class="md:hidden p-2.5 rounded-xl text-stone-800 hover:text-stone-950 hover:bg-stone-100 focus:outline-none focus:ring-2 focus:ring-gold-500" 
+                    aria-label="Abrir menú de navegación">
+                <i data-lucide="menu" id="menu-icon-open" class="w-6 h-6"></i>
+                <i data-lucide="x" id="menu-icon-close" class="w-6 h-6 hidden"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div id="mobile-menu" class="hidden md:hidden border-t border-stone-200 bg-white px-4 pt-3 pb-6 space-y-3 shadow-xl">
+            <a href="#inicio" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-stone-800 hover:bg-gold-50 hover:text-gold-700">Inicio</a>
+            <a href="#como-ayudamos" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-stone-800 hover:bg-gold-50 hover:text-gold-700">¿Cómo ayudamos?</a>
+            <a href="#beneficios" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-stone-800 hover:bg-gold-50 hover:text-gold-700">Beneficios</a>
+            <a href="#como-funciona" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-stone-800 hover:bg-gold-50 hover:text-gold-700">Cómo funciona</a>
+            <a href="#contacto" class="mobile-nav-link block px-3 py-2.5 rounded-lg text-base font-medium text-stone-800 hover:bg-gold-50 hover:text-gold-700">Contacto</a>
+            <div class="pt-2">
+                <a href="https://wa.me/56966874884?text=Hola,%20vengo%20desde%20la%20página%20web%20de%20Nala’s%20y%20me%20gustaría%20recibir%20información%20y%20orientación%20sobre%20las%20soluciones%20que%20ofrecen." 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="w-full flex items-center justify-center gap-2 bg-stone-950 text-gold-300 border border-gold-500/50 px-5 py-3 rounded-xl text-base font-semibold shadow-sm">
+                    <i data-lucide="message-circle" class="w-5 h-5 text-gold-400"></i>
+                    <span>Habla con nosotros por WhatsApp</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="flex-grow">
+        
+        <!-- SECCIÓN 1 — HERO: CLARIDAD INMEDIATA -->
+        <section id="inicio" class="relative pt-12 pb-20 md:pt-24 md:pb-32 overflow-hidden bg-white">
+            <!-- Subtle Gold Glow Element -->
+            <div class="absolute top-1/3 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[550px] h-[550px] bg-gold-200/20 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+                
+                <!-- Eyebrow Tag -->
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-gold-50 border border-gold-300/60 text-gold-800 text-xs sm:text-sm font-semibold mb-6 shadow-xs">
+                    <i data-lucide="sparkles" class="w-4 h-4 text-gold-600"></i>
+                    <span class="tracking-wide">Soluciones digitales pensadas para tus necesidades</span>
+                </div>
+
+                <!-- Main Heading (H1) -->
+                <h1 class="text-4xl sm:text-6xl lg:text-7xl font-bold font-heading text-stone-950 tracking-tight leading-[1.1] max-w-4xl mx-auto">
+                    La solución que necesitas, de forma <span class="italic text-gold-600 font-semibold">simple y personalizada.</span>
+                </h1>
+
+                <!-- Subtitle -->
+                <p class="mt-6 text-lg sm:text-xl text-stone-700 max-w-2xl mx-auto leading-relaxed font-normal">
+                    En <strong class="font-semibold text-stone-950">Nala’s</strong> te ayudamos a encontrar soluciones y servicios digitales adaptados a tus necesidades y objetivos, para que puedas ahorrar tiempo y avanzar con mayor claridad.
+                </p>
+
+                <!-- CTAs -->
+                <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4 max-w-md mx-auto">
+                    <a href="https://wa.me/56966874884?text=Hola,%20vengo%20desde%20la%20página%20web%20de%20Nala’s%20y%20me%20gustaría%20recibir%20información%20y%20orientación%20sobre%20las%20soluciones%20que%20ofrecen." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-stone-950 hover:bg-stone-800 text-gold-300 border border-gold-500/60 px-8 py-4 rounded-2xl text-base sm:text-lg font-bold shadow-lg transition-all transform hover:-translate-y-0.5 active:translate-y-0 pulse-subtle group">
+                        <i data-lucide="message-circle" class="w-6 h-6 text-gold-400 group-hover:scale-110 transition-transform"></i>
+                        <span>Habla con nosotros por WhatsApp</span>
+                    </a>
+                    
+                    <a href="#como-ayudamos" 
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-white hover:bg-stone-50 text-stone-900 border border-stone-300 px-6 py-4 rounded-2xl text-base font-semibold shadow-xs transition-all">
+                        <span>Conoce cómo podemos ayudarte</span>
+                        <i data-lucide="arrow-down" class="w-4 h-4 text-gold-600"></i>
+                    </a>
+                </div>
+
+                <!-- Trust Micro-badge -->
+                <div class="mt-10 flex items-center justify-center gap-6 text-xs sm:text-sm text-stone-600 font-medium">
+                    <span class="flex items-center gap-1.5">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600"></i>
+                        Sin compromisos molestos
+                    </span>
+                    <span class="hidden sm:inline text-stone-300">•</span>
+                    <span class="flex items-center gap-1.5">
+                        <i data-lucide="check-circle-2" class="w-4 h-4 text-gold-600"></i>
+                        Atención directa y cercana
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 2 — PROBLEMA / EMPATÍA -->
+        <section class="py-16 sm:py-24 bg-stone-50 border-y border-stone-200/80">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <!-- Section Header -->
+                <div class="text-center max-w-3xl mx-auto">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-700 bg-gold-100/80 border border-gold-300/50 px-3 py-1 rounded-full">¿Te identificas?</span>
+                    <h2 class="mt-4 text-3xl sm:text-5xl font-bold font-heading text-stone-950 tracking-tight">
+                        Cuando sabes que necesitas avanzar, pero no tienes claro por dónde empezar.
+                    </h2>
+                    <p class="mt-4 text-base sm:text-lg text-stone-600">
+                        A veces el mayor obstáculo no es la falta de opciones, sino la falta de claridad para tomar la decisión correcta.
+                    </p>
+                </div>
+
+                <!-- Problem Cards Grid -->
+                <div class="mt-12 grid grid-cols-1 md:grid-cols-2 gap-6">
+                    
+                    <!-- Item 1 -->
+                    <div class="p-6 rounded-2xl bg-white border border-stone-200 hover:border-gold-400 transition-colors shadow-xs flex gap-4 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-gold-50 border border-gold-200 text-gold-700 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="clock" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold font-heading text-stone-950">Falta de tiempo suficiente</h3>
+                            <p class="mt-1 text-stone-600 text-sm leading-relaxed">
+                                No tienes tiempo para investigar, probar y resolver todo por tu cuenta mientras atiendes tus demás responsabilidades.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2 -->
+                    <div class="p-6 rounded-2xl bg-white border border-stone-200 hover:border-gold-400 transition-colors shadow-xs flex gap-4 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-gold-50 border border-gold-200 text-gold-700 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="help-circle" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold font-heading text-stone-950">Incertidumbre sobre qué elegir</h3>
+                            <p class="mt-1 text-stone-600 text-sm leading-relaxed">
+                                Existen demasiadas alternativas en el mercado digital y no sabes exactamente cuál es la más adecuada para tu caso.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3 -->
+                    <div class="p-6 rounded-2xl bg-white border border-stone-200 hover:border-gold-400 transition-colors shadow-xs flex gap-4 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-gold-50 border border-gold-200 text-gold-700 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="rotate-ccw" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold font-heading text-stone-950">Intentos sin los resultados esperados</h3>
+                            <p class="mt-1 text-stone-600 text-sm leading-relaxed">
+                                Has probado distintas opciones o herramientas previas, pero no lograste obtener los beneficios que realmente buscabas.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 4 -->
+                    <div class="p-6 rounded-2xl bg-white border border-stone-200 hover:border-gold-400 transition-colors shadow-xs flex gap-4 items-start">
+                        <div class="w-12 h-12 rounded-xl bg-gold-50 border border-gold-200 text-gold-700 flex items-center justify-center shrink-0 mt-0.5">
+                            <i data-lucide="compass" class="w-6 h-6"></i>
+                        </div>
+                        <div>
+                            <h3 class="text-xl font-bold font-heading text-stone-950">Necesidad de orientación clara</h3>
+                            <p class="mt-1 text-stone-600 text-sm leading-relaxed">
+                                Sientes que estás avanzando a ciegas y necesitas a alguien con quien conversar para validar el siguiente paso correcto.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Empathy Transition Box -->
+                <div class="mt-12 p-8 rounded-2xl bg-stone-950 border border-gold-500/30 text-white text-center shadow-xl">
+                    <p class="text-lg sm:text-2xl font-heading font-medium max-w-3xl mx-auto leading-relaxed text-stone-200">
+                        “No siempre necesitas más información. A veces necesitas una <span class="text-gold-400 font-bold italic border-b border-gold-400 pb-0.5">solución clara</span> y alguien que te ayude a encontrarla.”
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 3 — PROPUESTA DE VALOR -->
+        <section id="como-ayudamos" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-700 bg-gold-50 px-3 py-1 rounded-full border border-gold-200">Nuestro Enfoque</span>
+                    <h2 class="mt-4 text-3xl sm:text-5xl font-bold font-heading text-stone-950 tracking-tight">
+                        Una solución pensada para lo que realmente necesitas.
+                    </h2>
+                    <p class="mt-4 text-base sm:text-lg text-stone-600">
+                        No creemos en entregarte algo estándar o genérico. Nos enfocamos en entender tu situación particular para que puedas tomar una decisión informada.
+                    </p>
+                </div>
+
+                <!-- 4 Steps Flow Visualization -->
+                <div class="mt-14 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 relative">
+                    
+                    <!-- Step 1 -->
+                    <div class="bg-stone-50 p-6 rounded-2xl border border-stone-200 shadow-xs flex flex-col items-center text-center relative z-10 group hover:border-gold-400 transition-all">
+                        <div class="w-12 h-12 rounded-full bg-stone-950 border border-gold-500/40 text-gold-400 font-heading font-bold flex items-center justify-center text-lg mb-4">
+                            01
+                        </div>
+                        <h3 class="font-bold font-heading text-stone-950 text-xl mb-2">Entender</h3>
+                        <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                            Escuchamos tu necesidad, idea u objetivo específico antes de sugerir cualquier camino.
+                        </p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-stone-50 p-6 rounded-2xl border border-stone-200 shadow-xs flex flex-col items-center text-center relative z-10 group hover:border-gold-400 transition-all">
+                        <div class="w-12 h-12 rounded-full bg-stone-950 border border-gold-500/40 text-gold-400 font-heading font-bold flex items-center justify-center text-lg mb-4">
+                            02
+                        </div>
+                        <h3 class="font-bold font-heading text-stone-950 text-xl mb-2">Orientar</h3>
+                        <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                            Te guiamos en lenguaje simple, sin modismos técnicos innecesarios ni confusión.
+                        </p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-stone-50 p-6 rounded-2xl border border-stone-200 shadow-xs flex flex-col items-center text-center relative z-10 group hover:border-gold-400 transition-all">
+                        <div class="w-12 h-12 rounded-full bg-stone-950 border border-gold-500/40 text-gold-400 font-heading font-bold flex items-center justify-center text-lg mb-4">
+                            03
+                        </div>
+                        <h3 class="font-bold font-heading text-stone-950 text-xl mb-2">Encontrar</h3>
+                        <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                            Identificamos la alternativa digital que mejor se adapta a lo que buscas resolver.
+                        </p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="bg-stone-50 p-6 rounded-2xl border border-stone-200 shadow-xs flex flex-col items-center text-center relative z-10 group hover:border-gold-400 transition-all">
+                        <div class="w-12 h-12 rounded-full bg-stone-950 border border-gold-500/40 text-gold-400 font-heading font-bold flex items-center justify-center text-lg mb-4">
+                            04
+                        </div>
+                        <h3 class="font-bold font-heading text-stone-950 text-xl mb-2">Avanzar</h3>
+                        <p class="text-stone-600 text-xs sm:text-sm leading-relaxed">
+                            Inicias el proceso con la confianza y seguridad de haber elegido lo correcto.
+                        </p>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 4 — BENEFICIOS PRINCIPALES -->
+        <section id="beneficios" class="py-16 sm:py-24 bg-stone-50 border-t border-stone-200/80">
+            <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-700 bg-gold-100/80 border border-gold-300/50 px-3 py-1 rounded-full">Lo que obtienes</span>
+                    <h2 class="mt-4 text-3xl sm:text-5xl font-bold font-heading text-stone-950 tracking-tight">
+                        ¿Cómo podemos ayudarte?
+                    </h2>
+                    <p class="mt-4 text-base sm:text-lg text-stone-600">
+                        Diseñamos nuestra atención y servicios en torno a tres pilares fundamentales para tu tranquilidad.
+                    </p>
+                </div>
+
+                <!-- 3 Benefits Cards -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Benefit 1 -->
+                    <div class="bg-white rounded-3xl p-8 border border-stone-200 hover:border-gold-400 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-stone-950 text-gold-400 border border-gold-500/30 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform mb-6">
+                                <i data-lucide="zap" class="w-7 h-7"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold font-heading text-stone-950 mb-3">
+                                ⏱️ Ahorra tiempo
+                            </h3>
+                            <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                                Soluciones prácticas diseñadas para simplificar procesos y evitar complicaciones innecesarias. Te ahorramos horas de búsqueda e incertidumbre.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-stone-200/80 flex items-center text-xs font-semibold text-gold-700 uppercase tracking-wider">
+                            <span>Soluciones directas y al grano</span>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 2 -->
+                    <div class="bg-white rounded-3xl p-8 border border-stone-200 hover:border-gold-400 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-stone-950 text-gold-400 border border-gold-500/30 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform mb-6">
+                                <i data-lucide="user-check" class="w-7 h-7"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold font-heading text-stone-950 mb-3">
+                                🤝 Atención personalizada
+                            </h3>
+                            <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                                Recibe una orientación cercana basada exclusivamente en las necesidades, situación y objetivos únicos de tu proyecto o idea.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-stone-200/80 flex items-center text-xs font-semibold text-gold-700 uppercase tracking-wider">
+                            <span>Adaptado 100% a ti</span>
+                        </div>
+                    </div>
+
+                    <!-- Benefit 3 -->
+                    <div class="bg-white rounded-3xl p-8 border border-stone-200 hover:border-gold-400 hover:shadow-xl transition-all duration-300 flex flex-col justify-between group">
+                        <div>
+                            <div class="w-14 h-14 rounded-2xl bg-stone-950 text-gold-400 border border-gold-500/30 flex items-center justify-center shadow-md group-hover:scale-105 transition-transform mb-6">
+                                <i data-lucide="target" class="w-7 h-7"></i>
+                            </div>
+                            <h3 class="text-2xl font-bold font-heading text-stone-950 mb-3">
+                                🎯 Enfoque en resultados
+                            </h3>
+                            <p class="text-stone-600 text-sm sm:text-base leading-relaxed">
+                                Buscamos soluciones orientadas a generar un beneficio real y práctico, ayudándote a avanzar de forma segura hacia lo que quieres conseguir.
+                            </p>
+                        </div>
+                        <div class="mt-8 pt-4 border-t border-stone-200/80 flex items-center text-xs font-semibold text-gold-700 uppercase tracking-wider">
+                            <span>Avance medible y constante</span>
+                        </div>
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 5 — DIFERENCIADOR -->
+        <section class="py-16 sm:py-24 bg-stone-950 text-white relative overflow-hidden border-y border-gold-500/20">
+            <div class="absolute -right-20 -bottom-20 w-96 h-96 bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+            
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+                
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    
+                    <div class="lg:col-span-7">
+                        <span class="text-xs font-bold uppercase tracking-widest text-gold-400 bg-stone-900 border border-gold-500/40 px-3 py-1 rounded-full">Nuestra diferencia</span>
+                        <h2 class="mt-4 text-3xl sm:text-5xl font-bold font-heading tracking-tight text-white leading-tight">
+                            No creemos en soluciones genéricas para necesidades diferentes.
+                        </h2>
+                        <p class="mt-4 text-stone-300 text-base sm:text-lg leading-relaxed">
+                            Cada persona, emprendedor o pequeño negocio se encuentra en una situación distinta. Por eso, en Nala’s no buscamos ofrecerte una solución preconcebida. Primero buscamos comprender exactamente qué necesitas para luego orientarte con total transparencia.
+                        </p>
+                        <div class="mt-6 pt-6 border-t border-stone-800">
+                            <p class="text-gold-300/90 text-sm italic font-heading text-lg">
+                                “No se trata simplemente de ofrecerte algo. Se trata de entender qué necesitas para orientarte hacia una solución que tenga sentido para ti.”
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="lg:col-span-5 space-y-4">
+                        
+                        <!-- Concept 1 -->
+                        <div class="p-5 rounded-2xl bg-stone-900/90 border border-gold-500/30 flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center shrink-0 font-bold border border-gold-500/30">
+                                <i data-lucide="heart" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg font-heading">Cercanía</h3>
+                                <p class="text-xs text-stone-400">Trato directo, accesible y sin barreras complejas.</p>
+                            </div>
+                        </div>
+
+                        <!-- Concept 2 -->
+                        <div class="p-5 rounded-2xl bg-stone-900/90 border border-gold-500/30 flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center shrink-0 font-bold border border-gold-500/30">
+                                <i data-lucide="sliders" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg font-heading">Personalización</h3>
+                                <p class="text-xs text-stone-400">Atención a la medida de tu objetivo actual.</p>
+                            </div>
+                        </div>
+
+                        <!-- Concept 3 -->
+                        <div class="p-5 rounded-2xl bg-stone-900/90 border border-gold-500/30 flex items-center gap-4">
+                            <div class="w-10 h-10 rounded-xl bg-gold-500/20 text-gold-400 flex items-center justify-center shrink-0 font-bold border border-gold-500/30">
+                                <i data-lucide="sun" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h3 class="font-bold text-white text-lg font-heading">Claridad</h3>
+                                <p class="text-xs text-stone-400">Explicaciones sencillas para avanzar seguro.</p>
+                            </div>
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 6 — CÓMO FUNCIONA -->
+        <section id="como-funciona" class="py-16 sm:py-24 bg-white">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                
+                <div class="text-center max-w-3xl mx-auto mb-16">
+                    <span class="text-xs font-bold uppercase tracking-widest text-gold-700 bg-gold-50 px-3 py-1 rounded-full border border-gold-200">Pasos simples</span>
+                    <h2 class="mt-4 text-3xl sm:text-5xl font-bold font-heading text-stone-950 tracking-tight">
+                        ¿Cómo funciona?
+                    </h2>
+                    <p class="mt-4 text-base sm:text-lg text-stone-600">
+                        Un proceso rápido y sin complicaciones para ayudarte a resolver lo que necesitas.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                    
+                    <!-- Step 1 -->
+                    <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 shadow-xs relative flex flex-col justify-between hover:border-gold-400 transition-colors">
+                        <div>
+                            <span class="text-5xl font-extrabold font-heading text-gold-500/40 block mb-2">01</span>
+                            <h3 class="text-2xl font-bold font-heading text-stone-950 mb-3">1. Cuéntanos qué necesitas</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed">
+                                Escríbenos directamente por WhatsApp y explícanos brevemente tu situación, necesidad u objetivo actual.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 shadow-xs relative flex flex-col justify-between hover:border-gold-400 transition-colors">
+                        <div>
+                            <span class="text-5xl font-extrabold font-heading text-gold-500/40 block mb-2">02</span>
+                            <h3 class="text-2xl font-bold font-heading text-stone-950 mb-3">2. Recibe orientación</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed">
+                                Analizamos lo que nos cuentas y te orientamos de forma personalizada para entender qué alternativa es la más conveniente para ti.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="bg-stone-50 p-8 rounded-3xl border border-stone-200 shadow-xs relative flex flex-col justify-between hover:border-gold-400 transition-colors">
+                        <div>
+                            <span class="text-5xl font-extrabold font-heading text-gold-500/40 block mb-2">03</span>
+                            <h3 class="text-2xl font-bold font-heading text-stone-950 mb-3">3. Avanza con una solución clara</h3>
+                            <p class="text-stone-600 text-sm leading-relaxed">
+                                Conoce las opciones disponibles y da el siguiente paso con total claridad y tranquilidad.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+
+                <!-- Mid-page CTA -->
+                <div class="mt-12 text-center">
+                    <a href="https://wa.me/56966874884?text=Hola,%20vengo%20desde%20la%20página%20web%20de%20Nala’s%20y%20me%20gustaría%20recibir%20información%20y%20orientación%20sobre%20las%20soluciones%20que%20ofrecen." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center justify-center gap-3 bg-stone-950 hover:bg-stone-800 text-gold-300 border border-gold-500/60 px-8 py-4 rounded-2xl text-base sm:text-lg font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5">
+                        <i data-lucide="message-circle" class="w-5 h-5 text-gold-400"></i>
+                        <span>Quiero recibir orientación por WhatsApp</span>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- INTERACTIVE ASSISTANT HELPER (Interactive Quiz Widget) -->
+        <section class="py-12 bg-stone-50 border-y border-stone-200">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <div class="bg-white rounded-3xl p-6 sm:p-10 shadow-xs border border-gold-300/60">
+                    <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-gold-50 border border-gold-200 text-gold-800 text-xs font-semibold mb-3">
+                        <i data-lucide="help-circle" class="w-3.5 h-3.5 text-gold-600"></i>
+                        <span>Asistente interactivo de contacto</span>
+                    </div>
+                    <h3 class="text-2xl sm:text-3xl font-bold font-heading text-stone-950">¿Quieres enviar un mensaje estructurado?</h3>
+                    <p class="mt-2 text-sm text-stone-600 max-w-xl mx-auto">
+                        Selecciona tu perfil principal para preparar tu consulta automáticamente antes de enviarla a nuestro WhatsApp:
+                    </p>
+
+                    <!-- Interactive Options Selector -->
+                    <div class="mt-6 grid grid-cols-2 sm:grid-cols-4 gap-3 text-left">
+                        <button type="button" onclick="selectNeed('Emprendedor / Pequeño negocio')" class="need-btn border border-stone-200 hover:border-gold-500 rounded-xl p-3 bg-stone-50 hover:bg-gold-50/60 transition-all text-xs font-medium text-stone-800 flex flex-col items-center text-center gap-2">
+                            <i data-lucide="briefcase" class="w-5 h-5 text-gold-600"></i>
+                            <span>Emprendedor / Pequeño negocio</span>
+                        </button>
+                        <button type="button" onclick="selectNeed('Freelance / Profesional')" class="need-btn border border-stone-200 hover:border-gold-500 rounded-xl p-3 bg-stone-50 hover:bg-gold-50/60 transition-all text-xs font-medium text-stone-800 flex flex-col items-center text-center gap-2">
+                            <i data-lucide="user" class="w-5 h-5 text-gold-600"></i>
+                            <span>Freelancer / Profesional</span>
+                        </button>
+                        <button type="button" onclick="selectNeed('Optimizar procesos personales')" class="need-btn border border-stone-200 hover:border-gold-500 rounded-xl p-3 bg-stone-50 hover:bg-gold-50/60 transition-all text-xs font-medium text-stone-800 flex flex-col items-center text-center gap-2">
+                            <i data-lucide="sliders" class="w-5 h-5 text-gold-600"></i>
+                            <span>Optimizar mis procesos</span>
+                        </button>
+                        <button type="button" onclick="selectNeed('Necesito orientación general')" class="need-btn border border-stone-200 hover:border-gold-500 rounded-xl p-3 bg-stone-50 hover:bg-gold-50/60 transition-all text-xs font-medium text-stone-800 flex flex-col items-center text-center gap-2">
+                            <i data-lucide="compass" class="w-5 h-5 text-gold-600"></i>
+                            <span>Orientación general</span>
+                        </button>
+                    </div>
+
+                    <!-- Custom Message Preview & Action -->
+                    <div id="interactive-box" class="mt-6 p-4 bg-stone-50 rounded-2xl border border-stone-200 text-left hidden">
+                        <p class="text-xs text-gold-700 font-semibold uppercase mb-1">Mensaje que se enviará:</p>
+                        <p id="custom-wa-text" class="text-xs sm:text-sm text-stone-900 font-medium italic"></p>
+                        <div class="mt-4 text-right">
+                            <a id="interactive-wa-btn" href="#" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-stone-950 text-gold-300 border border-gold-500/50 hover:bg-stone-800 px-5 py-2.5 rounded-xl text-xs sm:text-sm font-bold shadow-xs">
+                                <i data-lucide="send" class="w-4 h-4 text-gold-400"></i>
+                                <span>Enviar este mensaje por WhatsApp</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECCIÓN 7 — TESTIMONIO -->
+        <section class="py-16 sm:py-24 bg-white">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                
+                <span class="text-xs font-bold uppercase tracking-widest text-gold-700 bg-gold-50 border border-gold-200 px-3 py-1 rounded-full">Experiencia</span>
+                <h2 class="mt-4 text-3xl sm:text-4xl font-bold font-heading text-stone-950 tracking-tight">
+                    Una atención que ayuda a avanzar con más seguridad.
+                </h2>
+
+                <div class="mt-10 relative bg-stone-50 p-8 sm:p-12 rounded-3xl border border-stone-200/90 shadow-xs text-left">
+                    <div class="text-gold-500 mb-4">
+                        <i data-lucide="quote" class="w-10 h-10"></i>
+                    </div>
+                    <blockquote class="text-lg sm:text-2xl font-heading text-stone-800 leading-relaxed italic">
+                        “Antes de trabajar con nosotros, no tenía claridad sobre cómo avanzar ni qué opción era la más adecuada para mí. Recibí una atención personalizada, encontré una solución adaptada a mis necesidades y pude avanzar con mayor seguridad y confianza.”
+                    </blockquote>
+                    <div class="mt-6 pt-6 border-t border-stone-200 flex items-center justify-between">
+                        <div class="flex items-center gap-3">
+                            <div class="w-10 h-10 rounded-full bg-stone-950 text-gold-400 font-bold font-heading flex items-center justify-center text-base border border-gold-500/40">
+                                N
+                            </div>
+                            <div>
+                                <p class="text-sm font-bold text-stone-950">Cliente Nala’s</p>
+                                <p class="text-xs text-stone-500">Experiencia de atención personalizada</p>
+                            </div>
+                        </div>
+                        <div class="flex text-gold-500 gap-1" aria-label="Calificación 5 estrellas">
+                            <i data-lucide="star" class="w-4 h-4 fill-gold-500"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-gold-500"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-gold-500"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-gold-500"></i>
+                            <i data-lucide="star" class="w-4 h-4 fill-gold-500"></i>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- SECCIÓN 8 — CTA FINAL -->
+        <section id="contacto" class="py-16 sm:py-24 bg-stone-950 text-white relative overflow-hidden border-t border-gold-500/30">
+            <!-- Decorative circle -->
+            <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[700px] h-[700px] bg-gold-500/10 rounded-full blur-3xl pointer-events-none"></div>
+
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10">
+                
+                <h2 class="text-3xl sm:text-5xl lg:text-6xl font-bold font-heading tracking-tight text-white max-w-3xl mx-auto leading-tight">
+                    Cuéntanos qué necesitas. Nosotros te ayudamos a encontrar el siguiente paso.
+                </h2>
+                
+                <p class="mt-6 text-base sm:text-xl text-stone-300 max-w-2xl mx-auto leading-relaxed">
+                    Recibe información y orientación personalizada para conocer las soluciones que pueden ayudarte según tus necesidades y objetivos.
+                </p>
+
+                <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+                    <a href="https://wa.me/56966874884?text=Hola,%20vengo%20desde%20la%20página%20web%20de%20Nala’s%20y%20me%20gustaría%20recibir%20información%20y%20orientación%20sobre%20las%20soluciones%20que%20ofrecen." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="w-full sm:w-auto inline-flex items-center justify-center gap-3 bg-gradient-to-r from-gold-500 to-gold-600 hover:from-gold-600 hover:to-gold-700 text-stone-950 px-10 py-5 rounded-2xl text-lg sm:text-xl font-bold shadow-xl transition-all transform hover:-translate-y-1 active:translate-y-0">
+                        <i data-lucide="message-circle" class="w-7 h-7 text-stone-950"></i>
+                        <span>Hablar por WhatsApp</span>
+                    </a>
+                </div>
+
+                <div class="mt-8 flex flex-col sm:flex-row items-center justify-center gap-3 text-stone-400 text-sm">
+                    <span class="flex items-center gap-2">
+                        <i data-lucide="phone" class="w-4 h-4 text-gold-400"></i>
+                        Atención vía WhatsApp: <strong>+56 9 66874884</strong>
+                    </span>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- SECCIÓN 9 — FOOTER -->
+    <footer class="bg-black text-stone-400 py-12 border-t border-stone-800">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 pb-8 border-b border-stone-900">
+                
+                <!-- Logo & Short Info -->
+                <div class="flex items-center gap-3 text-center md:text-left">
+                    <div class="w-10 h-10 rounded-xl bg-stone-900 border border-gold-500/40 text-gold-400 font-heading font-bold text-xl flex items-center justify-center">
+                        N
+                    </div>
+                    <div>
+                        <span class="text-xl font-bold font-heading text-white tracking-widest uppercase">Nala’s</span>
+                        <p class="text-xs text-stone-400 mt-0.5">La solución que necesitas, de forma simple y personalizada.</p>
+                    </div>
+                </div>
+
+                <!-- Footer Quick Contact -->
+                <div class="flex items-center gap-4 text-sm">
+                    <a href="https://wa.me/56966874884?text=Hola,%20vengo%20desde%20la%20página%20web%20de%20Nala’s%20y%20me%20gustaría%20recibir%20información%20y%20orientación%20sobre%20las%20soluciones%20que%20ofrecen." 
+                       target="_blank" 
+                       rel="noopener noreferrer"
+                       class="inline-flex items-center gap-2 text-stone-300 hover:text-gold-400 transition-colors">
+                        <i data-lucide="message-circle" class="w-4 h-4 text-gold-400"></i>
+                        <span>WhatsApp: +56 9 66874884</span>
+                    </a>
+                </div>
+
+            </div>
+
+            <!-- Copyright -->
+            <div class="mt-8 flex flex-col sm:flex-row items-center justify-between text-xs text-stone-500 gap-4">
+                <p>&copy; <span id="year"></span> Nala’s. Todos los derechos reservados.</p>
+                <p>Soluciones Digitales Personalizadas</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <div class="fixed bottom-6 right-6 z-50">
+        <a href="https://wa.me/56966874884?text=Hola,%20vengo%20desde%20la%20página%20web%20de%20Nala’s%20y%20me%20gustaría%20recibir%20información%20y%20orientación%20sobre%20las%20soluciones%20que%20ofrecen." 
+           target="_blank" 
+           rel="noopener noreferrer"
+           aria-label="Hablar por WhatsApp con Nala's"
+           class="group relative flex items-center justify-center w-14 h-14 bg-stone-950 border border-gold-500/60 text-gold-400 rounded-full shadow-2xl hover:scale-110 transition-all duration-300 focus:outline-none focus:ring-4 focus:ring-gold-500/30 pulse-subtle">
+            <i data-lucide="message-circle" class="w-7 h-7 text-gold-400"></i>
+            
+            <span class="absolute right-16 top-1/2 -translate-y-1/2 bg-stone-900 text-gold-300 text-xs font-semibold px-3 py-1.5 rounded-lg whitespace-nowrap opacity-0 group-hover:opacity-100 transition-opacity shadow-lg pointer-events-none hidden sm:inline-block border border-gold-500/30">
+                ¡Habla con nosotros!
+            </span>
+        </a>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize Lucide Icons
+            lucide.createIcons();
+
+            // Set current copyright year
+            document.getElementById('year').textContent = new Date().getFullYear();
+
+            // Mobile Menu Toggle logic
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const menuIconOpen = document.getElementById('menu-icon-open');
+            const menuIconClose = document.getElementById('menu-icon-close');
+            const mobileNavLinks = document.querySelectorAll('.mobile-nav-link');
+
+            function toggleMenu() {
+                const isOpen = !mobileMenu.classList.contains('hidden');
+                if (isOpen) {
+                    mobileMenu.classList.add('hidden');
+                    menuIconOpen.classList.remove('hidden');
+                    menuIconClose.classList.add('hidden');
+                } else {
+                    mobileMenu.classList.remove('hidden');
+                    menuIconOpen.classList.add('hidden');
+                    menuIconClose.classList.remove('hidden');
+                }
+            }
+
+            if (mobileMenuBtn) {
+                mobileMenuBtn.addEventListener('click', toggleMenu);
+            }
+
+            mobileNavLinks.forEach(link => {
+                link.addEventListener('click', () => {
+                    if (!mobileMenu.classList.contains('hidden')) {
+                        toggleMenu();
+                    }
+                });
+            });
+        });
+
+        // Interactive Need Selection function
+        function selectNeed(needType) {
+            const box = document.getElementById('interactive-box');
+            const customText = document.getElementById('custom-wa-text');
+            const waBtn = document.getElementById('interactive-wa-btn');
+
+            const baseMessage = "Hola, vengo desde la página web de Nala’s y me gustaría recibir información y orientación sobre las soluciones que ofrecen. Mi necesidad es: ";
+            const fullMessage = baseMessage + needType;
+
+            customText.textContent = `"${fullMessage}"`;
+            
+            // Encode message for WhatsApp link
+            const encoded = encodeURIComponent(fullMessage);
+            waBtn.href = `https://wa.me/56966874884?text=${encoded}`;
+
+            box.classList.remove('hidden');
+            box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+    </script>
+</body>
+</html>
